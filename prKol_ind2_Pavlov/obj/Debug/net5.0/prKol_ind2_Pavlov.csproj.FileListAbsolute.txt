@@ -1,0 +1,16 @@
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov\bin\Debug\net5.0\prKol_ind2_Pavlov.exe
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov\bin\Debug\net5.0\prKol_ind2_Pavlov.deps.json
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov\bin\Debug\net5.0\prKol_ind2_Pavlov.runtimeconfig.json
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov\bin\Debug\net5.0\prKol_ind2_Pavlov.runtimeconfig.dev.json
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov\bin\Debug\net5.0\prKol_ind2_Pavlov.dll
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov\bin\Debug\net5.0\ref\prKol_ind2_Pavlov.dll
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov\bin\Debug\net5.0\prKol_ind2_Pavlov.pdb
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov\obj\Debug\net5.0\prKol_ind2_Pavlov.csproj.AssemblyReference.cache
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov\obj\Debug\net5.0\prKol_ind2_Pavlov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov\obj\Debug\net5.0\prKol_ind2_Pavlov.AssemblyInfoInputs.cache
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov\obj\Debug\net5.0\prKol_ind2_Pavlov.AssemblyInfo.cs
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov\obj\Debug\net5.0\prKol_ind2_Pavlov.csproj.CoreCompileInputs.cache
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov\obj\Debug\net5.0\prKol_ind2_Pavlov.dll
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov\obj\Debug\net5.0\ref\prKol_ind2_Pavlov.dll
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov\obj\Debug\net5.0\prKol_ind2_Pavlov.pdb
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov\obj\Debug\net5.0\prKol_ind2_Pavlov.genruntimeconfig.cache

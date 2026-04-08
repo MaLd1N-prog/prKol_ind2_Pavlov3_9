@@ -1,0 +1,10 @@
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov9\bin\Debug\prKol_ind2_Pavlov9.exe.config
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov9\bin\Debug\prKol_ind2_Pavlov9.exe
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov9\bin\Debug\prKol_ind2_Pavlov9.pdb
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov9\obj\Debug\prKol_ind2_Pavlov9.csproj.AssemblyReference.cache
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov9\obj\Debug\prKol_ind2_Pavlov9.Form1.resources
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov9\obj\Debug\prKol_ind2_Pavlov9.Properties.Resources.resources
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov9\obj\Debug\prKol_ind2_Pavlov9.csproj.GenerateResource.cache
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov9\obj\Debug\prKol_ind2_Pavlov9.csproj.CoreCompileInputs.cache
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov9\obj\Debug\prKol_ind2_Pavlov9.exe
+C:\Users\305-10\Desktop\Pavlov PR-23\prKol_ind2_Pavlov9\obj\Debug\prKol_ind2_Pavlov9.pdb
